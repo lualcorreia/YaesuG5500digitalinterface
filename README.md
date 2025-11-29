@@ -1,0 +1,1 @@
+# YaesuG5500digitalinterface
